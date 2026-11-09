@@ -1,0 +1,6 @@
+// scribe-elegy 의 데포르메 판 (1107 넷째 — 마물 목업 d5).
+import * as B from "./scribe-elegy.js";
+
+export const meta = { ...B.meta, name: B.meta.name + " — chunky", desc: B.meta.desc.slice(0, 120) + " (chunky)", tags: [...B.meta.tags, "chunky"], options: { ...B.meta.options, d: true } };
+export const create = (o) => B.create(o);
+export const HIT = B.HIT;
